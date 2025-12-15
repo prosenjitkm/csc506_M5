@@ -126,7 +126,7 @@ class HashTableService:
             "message": "Hash table cleared successfully"
         }
 
-    def insert_bulk(self, items: List[Dict[str, Any]]) -> Dict[str, Any]:
+    def bulk_insert(self, items: List[Dict[str, Any]]) -> Dict[str, Any]:
         """
         Insert multiple items
 
@@ -164,4 +164,9 @@ class HashTableService:
             "execution_time_ms": execution_time,
             "message": f"Inserted {success_count} out of {len(items)} items"
         }
+
+    # Alias for backwards compatibility
+    def insert_bulk(self, items: List[Dict[str, Any]]) -> Dict[str, Any]:
+        """Alias for bulk_insert"""
+        return self.bulk_insert(items)
 

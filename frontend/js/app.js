@@ -69,6 +69,24 @@ async function initHashTable() {
     const capacity = parseInt(document.getElementById('ht-capacity').value);
     const strategy = document.getElementById('ht-strategy').value;
 
+    // Check if hash table might have existing data
+    try {
+        const statsCheck = await apiRequest('/hashtable/statistics', 'GET');
+        if (statsCheck.size > 0) {
+            const confirmInit = confirm(
+                `⚠️ WARNING: Hash table contains ${statsCheck.size} items!\n\n` +
+                `Reinitializing will DELETE ALL existing data.\n\n` +
+                `Do you want to continue?`
+            );
+            if (!confirmInit) {
+                logToConsole('Initialization cancelled - data preserved', 'info');
+                return;
+            }
+        }
+    } catch (error) {
+        // Hash table not initialized yet, proceed
+    }
+
     logToConsole(`Initializing hash table with capacity=${capacity}, strategy=${strategy}...`, 'info');
 
     try {
@@ -112,6 +130,20 @@ async function hashTableBulkInsert() {
     logToConsole(`Generating ${count} test items...`, 'info');
 
     try {
+        // Check if hash table exists, if not initialize it
+        // This prevents creating a new instance if user already has data from single inserts
+        try {
+            const statsCheck = await apiRequest('/hashtable/statistics', 'GET');
+            logToConsole(`Hash table already initialized with ${statsCheck.size} items`, 'info');
+        } catch (error) {
+            // Hash table not initialized, create it
+            await apiRequest('/hashtable/init', 'POST', {
+                capacity: 101,
+                collision_strategy: document.getElementById('ht-strategy')?.value || 'chaining'
+            });
+            logToConsole(`Hash table initialized for bulk insert`, 'info');
+        }
+
         // Generate test data
         const testData = await apiRequest('/performance/generate-data', 'POST', {
             count: count,
@@ -130,6 +162,8 @@ async function hashTableBulkInsert() {
         if (result.failed_count > 0) {
             logToConsole(`${result.failed_count} items failed to insert`, 'warning');
         }
+
+        logToConsole(`💡 TIP: Don't click "Initialize Hash Table" again or you'll lose your data!`, 'warning');
     } catch (error) {
         logToConsole(`Bulk insert failed: ${error.message}`, 'error');
     }
@@ -148,7 +182,7 @@ async function hashTableSearch() {
     try {
         const result = await apiRequest('/hashtable/search', 'POST', { key });
 
-        if (result.success) {
+        if (result.found) {
             logToConsole(`Found: ${JSON.stringify(result.value)} (${result.execution_time_ms.toFixed(4)} ms)`, 'success');
         } else {
             logToConsole(`Key not found (${result.execution_time_ms.toFixed(4)} ms)`, 'warning');

@@ -1,0 +1,143 @@
+2025-12-14 22:40:24 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:40:24 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:40:25 - __main__ - INFO - Starting server on http://localhost:8000
+2025-12-14 22:40:26 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:40:26 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:40:26 - main - INFO - ================================================================================
+2025-12-14 22:40:26 - main - INFO - Data Structures API Starting...
+2025-12-14 22:40:26 - main - INFO - ================================================================================
+2025-12-14 22:40:26 - main - INFO - Available endpoints:
+2025-12-14 22:40:26 - main - INFO -   - Hash Table API: /api/hashtable/*
+2025-12-14 22:40:26 - main - INFO -   - Priority Queue API: /api/priorityqueue/*
+2025-12-14 22:40:26 - main - INFO -   - Performance API: /api/performance/*
+2025-12-14 22:40:26 - main - INFO -   - API Documentation: /api/docs
+2025-12-14 22:40:26 - main - INFO -   - Frontend: /
+2025-12-14 22:40:26 - main - INFO - ================================================================================
+2025-12-14 22:40:28 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:40:28 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:40:28 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:40:28 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:40:28 - main - INFO - ================================================================================
+2025-12-14 22:40:28 - main - INFO - Data Structures API Starting...
+2025-12-14 22:40:28 - main - INFO - ================================================================================
+2025-12-14 22:40:28 - main - INFO - Available endpoints:
+2025-12-14 22:40:28 - main - INFO -   - Hash Table API: /api/hashtable/*
+2025-12-14 22:40:28 - main - INFO -   - Priority Queue API: /api/priorityqueue/*
+2025-12-14 22:40:28 - main - INFO -   - Performance API: /api/performance/*
+2025-12-14 22:40:28 - main - INFO -   - API Documentation: /api/docs
+2025-12-14 22:40:28 - main - INFO -   - Frontend: /
+2025-12-14 22:40:28 - main - INFO - ================================================================================
+2025-12-14 22:44:29 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:44:29 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:44:29 - __main__ - INFO - Starting server on http://localhost:8000
+2025-12-14 22:44:31 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:44:31 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:44:31 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:44:31 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:44:31 - main - INFO - ================================================================================
+2025-12-14 22:44:31 - main - INFO - Data Structures API Starting...
+2025-12-14 22:44:31 - main - INFO - ================================================================================
+2025-12-14 22:44:31 - main - INFO - Available endpoints:
+2025-12-14 22:44:31 - main - INFO -   - Hash Table API: /api/hashtable/*
+2025-12-14 22:44:31 - main - INFO -   - Priority Queue API: /api/priorityqueue/*
+2025-12-14 22:44:31 - main - INFO -   - Performance API: /api/performance/*
+2025-12-14 22:44:31 - main - INFO -   - API Documentation: /api/docs
+2025-12-14 22:44:31 - main - INFO -   - Frontend: /
+2025-12-14 22:44:31 - main - INFO - ================================================================================
+2025-12-14 22:44:54 - main - INFO - Data Structures API Shutting down...
+2025-12-14 22:46:12 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:46:12 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:46:13 - __main__ - INFO - Starting server on http://localhost:8000
+2025-12-14 22:46:14 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:46:14 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:46:14 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:46:14 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:46:14 - main - INFO - ================================================================================
+2025-12-14 22:46:14 - main - INFO - Data Structures API Starting...
+2025-12-14 22:46:14 - main - INFO - ================================================================================
+2025-12-14 22:46:14 - main - INFO - Available endpoints:
+2025-12-14 22:46:14 - main - INFO -   - Hash Table API: /api/hashtable/*
+2025-12-14 22:46:14 - main - INFO -   - Priority Queue API: /api/priorityqueue/*
+2025-12-14 22:46:14 - main - INFO -   - Performance API: /api/performance/*
+2025-12-14 22:46:14 - main - INFO -   - API Documentation: /api/docs
+2025-12-14 22:46:14 - main - INFO -   - Frontend: /
+2025-12-14 22:46:14 - main - INFO - ================================================================================
+2025-12-14 22:48:24 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:48:24 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:48:24 - __main__ - INFO - Starting server on http://localhost:8000
+2025-12-14 22:48:25 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:48:25 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:48:25 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:48:25 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:48:25 - main - INFO - ================================================================================
+2025-12-14 22:48:25 - main - INFO - Data Structures API Starting...
+2025-12-14 22:48:25 - main - INFO - ================================================================================
+2025-12-14 22:48:25 - main - INFO - Available endpoints:
+2025-12-14 22:48:25 - main - INFO -   - Hash Table API: /api/hashtable/*
+2025-12-14 22:48:25 - main - INFO -   - Priority Queue API: /api/priorityqueue/*
+2025-12-14 22:48:25 - main - INFO -   - Performance API: /api/performance/*
+2025-12-14 22:48:25 - main - INFO -   - API Documentation: /api/docs
+2025-12-14 22:48:25 - main - INFO -   - Frontend: /
+2025-12-14 22:48:25 - main - INFO - ================================================================================
+2025-12-14 22:48:48 - models.hash_table - INFO - HashTable initialized with capacity=101, strategy=chaining
+2025-12-14 22:48:48 - services.hash_table_service - INFO - HashTableService initialized with capacity=101, strategy=chaining
+2025-12-14 22:48:48 - controllers.hash_table_controller - INFO - Hash table initialized: capacity=101, strategy=chaining
+2025-12-14 22:49:03 - main - INFO - Data Structures API Shutting down...
+2025-12-14 22:52:54 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:52:54 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:52:54 - __main__ - INFO - Starting server on http://localhost:8000
+2025-12-14 22:52:55 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:52:55 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:52:55 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:52:55 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:52:55 - main - INFO - ================================================================================
+2025-12-14 22:52:55 - main - INFO - Data Structures API Starting...
+2025-12-14 22:52:55 - main - INFO - ================================================================================
+2025-12-14 22:52:55 - main - INFO - Available endpoints:
+2025-12-14 22:52:55 - main - INFO -   - Hash Table API: /api/hashtable/*
+2025-12-14 22:52:55 - main - INFO -   - Priority Queue API: /api/priorityqueue/*
+2025-12-14 22:52:55 - main - INFO -   - Performance API: /api/performance/*
+2025-12-14 22:52:55 - main - INFO -   - API Documentation: /api/docs
+2025-12-14 22:52:55 - main - INFO -   - Frontend: /
+2025-12-14 22:52:55 - main - INFO - ================================================================================
+2025-12-14 22:57:32 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:57:32 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:57:32 - __main__ - INFO - Starting server on http://localhost:8000
+2025-12-14 22:57:34 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:57:34 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:57:35 - config.logging_config - INFO - Logging initialized. Log file: C:\Users\prose\IdeaProjects\csc506_M5\logs\app_20251214.log
+2025-12-14 22:57:35 - config.logging_config - INFO - Log level: INFO
+2025-12-14 22:57:35 - main - INFO - ================================================================================
+2025-12-14 22:57:35 - main - INFO - Data Structures API Starting...
+2025-12-14 22:57:35 - main - INFO - ================================================================================
+2025-12-14 22:57:35 - main - INFO - Available endpoints:
+2025-12-14 22:57:35 - main - INFO -   - Hash Table API: /api/hashtable/*
+2025-12-14 22:57:35 - main - INFO -   - Priority Queue API: /api/priorityqueue/*
+2025-12-14 22:57:35 - main - INFO -   - Performance API: /api/performance/*
+2025-12-14 22:57:35 - main - INFO -   - API Documentation: /api/docs
+2025-12-14 22:57:35 - main - INFO -   - Frontend: /
+2025-12-14 22:57:35 - main - INFO - ================================================================================
+2025-12-14 23:00:02 - controllers.performance_controller - INFO - Starting stress test: max_items=1000
+2025-12-14 23:00:02 - services.performance_service - INFO - Starting hash table stress test with 1000 items
+2025-12-14 23:00:02 - models.hash_table - INFO - HashTable initialized with capacity=101, strategy=chaining
+2025-12-14 23:00:02 - services.hash_table_service - INFO - HashTableService initialized with capacity=101, strategy=chaining
+2025-12-14 23:00:02 - services.performance_service - INFO - Generated 1000 test items
+2025-12-14 23:00:02 - services.performance_service - INFO - Stress test complete. Final load factor: 9.90
+2025-12-14 23:00:08 - controllers.performance_controller - INFO - Starting performance comparison: dataset_size=100, searches=50
+2025-12-14 23:00:08 - services.performance_service - INFO - Starting performance comparison with 100 items
+2025-12-14 23:00:08 - services.performance_service - INFO - Generated 100 test items
+2025-12-14 23:00:08 - models.hash_table - INFO - HashTable initialized with capacity=200, strategy=chaining
+2025-12-14 23:00:08 - services.hash_table_service - INFO - HashTableService initialized with capacity=200, strategy=chaining
+2025-12-14 23:00:08 - controllers.performance_controller - ERROR - Error in performance comparison: 'HashTableService' object has no attribute 'linear_search'
+2025-12-14 23:00:18 - models.priority_queue - INFO - PriorityQueue initialized with heap_type=max_heap
+2025-12-14 23:00:18 - services.priority_queue_service - INFO - PriorityQueueService initialized with heap_type=max_heap
+2025-12-14 23:00:18 - controllers.priority_queue_controller - INFO - Priority queue initialized: heap_type=max_heap
+2025-12-14 23:01:18 - models.hash_table - INFO - HashTable initialized with capacity=101, strategy=linear_probing
+2025-12-14 23:01:18 - services.hash_table_service - INFO - HashTableService initialized with capacity=101, strategy=linear_probing
+2025-12-14 23:01:18 - controllers.hash_table_controller - INFO - Hash table initialized: capacity=101, strategy=linear_probing
+2025-12-14 23:01:33 - controllers.hash_table_controller - INFO - Insert operation: key=50, success=True
+2025-12-14 23:01:38 - controllers.hash_table_controller - ERROR - Error searching item: 'success'
+2025-12-15 00:48:40 - main - INFO - Data Structures API Shutting down...
+2025-12-15 00:50:42 - watchfiles.main - INFO - 3 changes detected
+2025-12-15 00:50:42 - main - INFO - Data Structures API Shutting down...
+2025-12-15 00:50:43 - watchfiles.main - INFO - 5 changes detected

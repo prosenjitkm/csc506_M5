@@ -96,9 +96,8 @@ async def bulk_insert_items(request: BulkInsertRequest = Body(...)):
         ht_service = HashTableService()
 
     try:
-        # Convert list of dicts to list of tuples
-        items = [(item["key"], item["value"]) for item in request.items]
-        result = ht_service.bulk_insert(items)
+        # Pass items as list of dicts (service expects dicts, not tuples)
+        result = ht_service.bulk_insert(request.items)
         logger.info(f"Bulk insert: {result['success_count']}/{result['total_items']} items inserted")
         return result
     except Exception as e:
@@ -116,7 +115,7 @@ async def search_item(request: SearchRequest = Body(...)):
 
     try:
         result = ht_service.search(request.key)
-        logger.info(f"Search operation: key={request.key}, found={result['success']}")
+        logger.info(f"Search operation: key={request.key}, found={result['found']}")
         return result
     except Exception as e:
         logger.error(f"Error searching item: {e}")

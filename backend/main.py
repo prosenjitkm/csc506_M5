@@ -4,6 +4,7 @@ Entry point for the REST API server
 """
 import sys
 from pathlib import Path
+from contextlib import asynccontextmanager
 
 # Add backend directory to Python path
 backend_dir = Path(__file__).parent
@@ -22,13 +23,36 @@ from controllers import hash_table_router, priority_queue_router, performance_ro
 setup_logging(log_level="INFO")
 logger = logging.getLogger(__name__)
 
+
+# Lifespan context manager for startup and shutdown events
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    """Manage application lifespan events"""
+    # Startup
+    logger.info("=" * 80)
+    logger.info("Data Structures API Starting...")
+    logger.info("=" * 80)
+    logger.info("Available endpoints:")
+    logger.info("  - Hash Table API: /api/hashtable/*")
+    logger.info("  - Priority Queue API: /api/priorityqueue/*")
+    logger.info("  - Performance API: /api/performance/*")
+    logger.info("  - API Documentation: /api/docs")
+    logger.info("  - Frontend: /")
+    logger.info("=" * 80)
+
+    yield  # Application runs here
+
+    # Shutdown
+    logger.info("Data Structures API Shutting down...")
+
 # Create FastAPI application
 app = FastAPI(
     title="Data Structures API",
     description="REST API for Hash Table and Priority Queue implementations",
     version="1.0.0",
     docs_url="/api/docs",
-    redoc_url="/api/redoc"
+    redoc_url="/api/redoc",
+    lifespan=lifespan
 )
 
 # Configure CORS
@@ -76,28 +100,6 @@ async def health_check():
         "message": "API is running"
     }
 
-
-# Application startup event
-@app.on_event("startup")
-async def startup_event():
-    """Execute on application startup"""
-    logger.info("=" * 80)
-    logger.info("Data Structures API Starting...")
-    logger.info("=" * 80)
-    logger.info("Available endpoints:")
-    logger.info("  - Hash Table API: /api/hashtable/*")
-    logger.info("  - Priority Queue API: /api/priorityqueue/*")
-    logger.info("  - Performance API: /api/performance/*")
-    logger.info("  - API Documentation: /api/docs")
-    logger.info("  - Frontend: /")
-    logger.info("=" * 80)
-
-
-# Application shutdown event
-@app.on_event("shutdown")
-async def shutdown_event():
-    """Execute on application shutdown"""
-    logger.info("Data Structures API Shutting down...")
 
 
 if __name__ == "__main__":

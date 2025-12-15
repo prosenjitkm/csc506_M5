@@ -15,6 +15,23 @@ class PerformanceService:
     """Service for performance comparison"""
 
     @staticmethod
+    def linear_search(data: List[Tuple[str, Any]], search_key: str) -> Any:
+        """
+        Perform linear search on a list of tuples
+
+        Args:
+            data: List of (key, value) tuples
+            search_key: Key to search for
+
+        Returns:
+            Value if found, None otherwise
+        """
+        for key, value in data:
+            if key == search_key:
+                return value
+        return None
+
+    @staticmethod
     def generate_test_data(count: int, key_prefix: str = "key") -> List[Tuple[str, Any]]:
         """
         Generate test data
@@ -89,7 +106,7 @@ class PerformanceService:
         linear_search_start = time.perf_counter()
         for key in search_keys:
             start = time.perf_counter()
-            ht_service.linear_search(test_data, key)
+            PerformanceService.linear_search(test_data, key)
             end = time.perf_counter()
             linear_search_times.append((end - start) * 1000)
         linear_search_end = time.perf_counter()
