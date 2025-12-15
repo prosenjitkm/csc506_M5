@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Structures Demo - Hash Table & Priority Queue</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 DATA STRUCTURES</h1>
+            <p>Interactive Hash Table and Priority Queue Implementation | Enterprise MVC Architecture</p>
+        </header>
+
+        <div class="tabs">
+            <button class="tab-button active" onclick="showTab('hashtable')">Hash Table</button>
+            <button class="tab-button" onclick="showTab('priorityqueue')">Priority Queue</button>
+            <button class="tab-button" onclick="showTab('performance')">Performance Comparison</button>
+            <button class="tab-button" onclick="showTab('documentation')">Documentation</button>
+        </div>
+
+        <!-- Hash Table Tab -->
+        <div id="hashtable-tab" class="tab-content active">
+            <div class="section">
+                <h2>🗂️ Hash Table Operations</h2>
+
+                <div class="config-section">
+                    <h3>⚙️ Configuration</h3>
+                    <div class="form-group">
+                        <label>Capacity:</label>
+                        <input type="number" id="ht-capacity" value="101" min="10">
+                    </div>
+                    <div class="form-group">
+                        <label>Collision Strategy:</label>
+                        <select id="ht-strategy">
+                            <option value="chaining">Chaining</option>
+                            <option value="linear_probing">Linear Probing</option>
+                        </select>
+                    </div>
+                    <button onclick="initHashTable()" class="btn btn-primary">Initialize Hash Table</button>
+                </div>
+
+                <div class="operations-section">
+                    <h3>🎯 Operations</h3>
+
+                    <div class="operation-card">
+                        <h4>➕ Insert</h4>
+                        <div class="form-group">
+                            <label>Key:</label>
+                            <input type="text" id="ht-insert-key" placeholder="Enter key">
+                        </div>
+                        <div class="form-group">
+                            <label>Value:</label>
+                            <input type="text" id="ht-insert-value" placeholder="Enter value">
+                        </div>
+                        <button onclick="hashTableInsert()" class="btn btn-success">Insert</button>
+                    </div>
+
+                    <div class="operation-card">
+                        <h4>Search</h4>
+                        <div class="form-group">
+                            <label>Key:</label>
+                            <input type="text" id="ht-search-key" placeholder="Enter key to search">
+                        </div>
+                        <button onclick="hashTableSearch()" class="btn btn-info">Search</button>
+                    </div>
+
+                    <div class="operation-card">
+                        <h4>Delete</h4>
+                        <div class="form-group">
+                            <label>Key:</label>
+                            <input type="text" id="ht-delete-key" placeholder="Enter key to delete">
+                        </div>
+                        <button onclick="hashTableDelete()" class="btn btn-danger">Delete</button>
+                    </div>
+
+                    <div class="operation-card">
+                        <h4>Bulk Operations</h4>
+                        <div class="form-group">
+                            <label>Number of Items:</label>
+                            <input type="number" id="ht-bulk-count" value="100" min="1" max="1000">
+                        </div>
+                        <button onclick="hashTableBulkInsert()" class="btn btn-primary">Bulk Insert</button>
+                        <button onclick="hashTableClear()" class="btn btn-warning">Clear All</button>
+                    </div>
+                </div>
+
+                <div class="stats-section">
+                    <h3>Statistics</h3>
+                    <button onclick="hashTableGetStats()" class="btn btn-info">Refresh Statistics</button>
+                    <div id="ht-stats" class="stats-display"></div>
+                </div>
+
+                <div class="items-section">
+                    <h3>Current Items</h3>
+                    <button onclick="hashTableGetItems()" class="btn btn-info">View All Items</button>
+                    <div id="ht-items" class="items-display"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Priority Queue Tab -->
+        <div id="priorityqueue-tab" class="tab-content">
+            <div class="section">
+                <h2>Priority Queue Operations</h2>
+
+                <div class="config-section">
+                    <h3>Configuration</h3>
+                    <div class="form-group">
+                        <label>Heap Type:</label>
+                        <select id="pq-type">
+                            <option value="max_heap">Max Heap</option>
+                            <option value="min_heap">Min Heap</option>
+                        </select>
+                    </div>
+                    <button onclick="initPriorityQueue()" class="btn btn-primary">Initialize Priority Queue</button>
+                </div>
+
+                <div class="operations-section">
+                    <h3>🎯 Operations</h3>
+
+                    <div class="operation-card">
+                        <h4>➕ Insert</h4>
+                        <div class="form-group">
+                            <label>Value:</label>
+                            <input type="text" id="pq-insert-value" placeholder="Enter value">
+                        </div>
+                        <div class="form-group">
+                            <label>Priority:</label>
+                            <input type="number" id="pq-insert-priority" placeholder="Enter priority" step="0.1">
+                        </div>
+                        <button onclick="priorityQueueInsert()" class="btn btn-success">Insert</button>
+                    </div>
+
+                    <div class="operation-card">
+                        <h4>🎁 Extract & Peek</h4>
+                        <button onclick="priorityQueueExtract()" class="btn btn-danger">Extract (Remove Top)</button>
+                        <button onclick="priorityQueuePeek()" class="btn btn-info">Peek (View Top)</button>
+                    </div>
+
+                    <div class="operation-card">
+                        <h4>🔍 Search</h4>
+                        <div class="form-group">
+                            <label>Value:</label>
+                            <input type="text" id="pq-search-value" placeholder="Enter value to search">
+                        </div>
+                        <button onclick="priorityQueueSearch()" class="btn btn-info">Search</button>
+                    </div>
+
+                    <div class="operation-card">
+                        <h4>🗑️ Delete</h4>
+                        <div class="form-group">
+                            <label>Value:</label>
+                            <input type="text" id="pq-delete-value" placeholder="Enter value to delete">
+                        </div>
+                        <button onclick="priorityQueueDelete()" class="btn btn-danger">Delete</button>
+                    </div>
+
+                    <div class="operation-card">
+                        <h4>⚡ Bulk Operations</h4>
+                        <div class="form-group">
+                            <label>Number of Items:</label>
+                            <input type="number" id="pq-bulk-count" value="100" min="1" max="1000">
+                        </div>
+                        <button onclick="priorityQueueBulkInsert()" class="btn btn-primary">Bulk Insert</button>
+                        <button onclick="priorityQueueClear()" class="btn btn-warning">Clear All</button>
+                    </div>
+                </div>
+
+                <div class="stats-section">
+                    <h3>📊 Statistics</h3>
+                    <button onclick="priorityQueueGetStats()" class="btn btn-info">Refresh Statistics</button>
+                    <button onclick="priorityQueueVerify()" class="btn btn-success">Verify Heap Property</button>
+                    <div id="pq-stats" class="stats-display"></div>
+                </div>
+
+                <div class="items-section">
+                    <h3>📦 Current Items</h3>
+                    <button onclick="priorityQueueGetItems()" class="btn btn-info">View All Items</button>
+                    <button onclick="priorityQueueGetItemsSorted()" class="btn btn-info">View Sorted Items</button>
+                    <div id="pq-items" class="items-display"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Performance Tab -->
+        <div id="performance-tab" class="tab-content">
+            <div class="section">
+                <h2>⚡ Performance Comparison</h2>
+
+                <div class="operation-card">
+                    <h3>🚀 Hash Table vs Linear Search</h3>
+                    <div class="form-group">
+                        <label>Dataset Size:</label>
+                        <input type="number" id="perf-dataset-size" value="100" min="10" max="10000">
+                    </div>
+                    <div class="form-group">
+                        <label>Number of Searches:</label>
+                        <input type="number" id="perf-search-count" value="50" min="1" max="1000">
+                    </div>
+                    <div class="form-group">
+                        <label>Collision Strategy:</label>
+                        <select id="perf-strategy">
+                            <option value="chaining">Chaining</option>
+                            <option value="linear_probing">Linear Probing</option>
+                        </select>
+                    </div>
+                    <button onclick="runPerformanceComparison()" class="btn btn-primary">Run Comparison</button>
+                </div>
+
+                <div class="operation-card">
+                    <h3>💪 Hash Table Stress Test</h3>
+                    <div class="form-group">
+                        <label>Maximum Items:</label>
+                        <input type="number" id="stress-max-items" value="1000" min="100" max="10000">
+                    </div>
+                    <div class="form-group">
+                        <label>Collision Strategy:</label>
+                        <select id="stress-strategy">
+                            <option value="chaining">Chaining</option>
+                            <option value="linear_probing">Linear Probing</option>
+                        </select>
+                    </div>
+                    <button onclick="runStressTest()" class="btn btn-primary">Run Stress Test</button>
+                </div>
+
+                <div id="performance-results" class="results-display"></div>
+            </div>
+        </div>
+
+        <!-- Documentation Tab -->
+        <div id="documentation-tab" class="tab-content">
+            <div class="section">
+                <h2>📚 Documentation</h2>
+
+                <div class="doc-section">
+                    <h3>🗂️ Hash Tables</h3>
+                    <h4>What is a Hash Table?</h4>
+                    <p>A hash table is a data structure that implements an associative array abstract data type,
+                    a structure that can map keys to values. It uses a hash function to compute an index into
+                    an array of buckets or slots, from which the desired value can be found.</p>
+
+                    <h4>Hash Functions</h4>
+                    <p>A hash function takes a key and converts it into an index in the hash table.
+                    Good hash functions have these properties:</p>
+                    <ul>
+                        <li>Deterministic: Same input always produces same output</li>
+                        <li>Uniform distribution: Keys are evenly distributed across the table</li>
+                        <li>Fast computation: O(1) time complexity</li>
+                    </ul>
+
+                    <h4>Perfect vs Non-Perfect Hashing</h4>
+                    <p><strong>Perfect Hashing:</strong> A hash function is perfect if it maps each key to a unique
+                    index with no collisions. This requires knowing all keys in advance and is typically used for
+                    static datasets.</p>
+
+                    <p><strong>Example of Perfect Hashing:</strong></p>
+                    <ul>
+                        <li>Keys: {10, 20, 30, 40, 50}</li>
+                        <li>Table size: 5</li>
+                        <li>Hash function: h(key) = (key / 10) - 1</li>
+                        <li>Result: 10→0, 20→1, 30→2, 40→3, 50→4 (no collisions)</li>
+                    </ul>
+
+                    <p><strong>Non-Perfect Hashing:</strong> In practice, most hash functions are non-perfect
+                    and will produce collisions. This is acceptable for dynamic datasets where keys are not
+                    known in advance.</p>
+
+                    <p><strong>Example of Non-Perfect Hashing:</strong></p>
+                    <ul>
+                        <li>Keys: {10, 15, 20, 25, 30}</li>
+                        <li>Table size: 5</li>
+                        <li>Hash function: h(key) = key % 5</li>
+                        <li>Result: 10→0, 15→0 (collision!), 20→0 (collision!), 25→0 (collision!), 30→0 (collision!)</li>
+                    </ul>
+
+                    <h4>Collision Handling Strategies</h4>
+                    <p><strong>Chaining:</strong> Each bucket contains a linked list of entries. When a collision
+                    occurs, the new entry is added to the list.</p>
+                    <ul>
+                        <li>Pros: Simple, handles high load factors well</li>
+                        <li>Cons: Extra memory for pointers, cache performance</li>
+                    </ul>
+
+                    <p><strong>Linear Probing:</strong> When a collision occurs, search for the next available
+                    slot sequentially.</p>
+                    <ul>
+                        <li>Pros: Better cache performance, no extra memory</li>
+                        <li>Cons: Clustering problems, performance degrades with high load factor</li>
+                    </ul>
+
+                    <h4>Time Complexity</h4>
+                    <ul>
+                        <li>Insert: Average O(1), Worst O(n)</li>
+                        <li>Search: Average O(1), Worst O(n)</li>
+                        <li>Delete: Average O(1), Worst O(n)</li>
+                    </ul>
+                </div>
+
+                <div class="doc-section">
+                    <h3>🎯 Priority Queues and Binary Heaps</h3>
+                    <h4>What is a Priority Queue?</h4>
+                    <p>A priority queue is an abstract data type where each element has a priority.
+                    Elements with higher priority are served before elements with lower priority.</p>
+
+                    <h4>Binary Heap Implementation</h4>
+                    <p>A binary heap is a complete binary tree that satisfies the heap property:</p>
+                    <ul>
+                        <li><strong>Max Heap:</strong> Parent node is always greater than or equal to children</li>
+                        <li><strong>Min Heap:</strong> Parent node is always less than or equal to children</li>
+                    </ul>
+
+                    <h4>Heap Operations</h4>
+                    <p><strong>Insert:</strong> Add element at the end, then "bubble up" to restore heap property</p>
+                    <p><strong>Extract:</strong> Remove root, move last element to root, then "bubble down"</p>
+                    <p><strong>Peek:</strong> View the root element without removing it</p>
+
+                    <h4>Time Complexity</h4>
+                    <ul>
+                        <li>Insert: O(log n)</li>
+                        <li>Extract: O(log n)</li>
+                        <li>Peek: O(1)</li>
+                        <li>Search: O(n)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Output Console -->
+        <div class="console">
+            <h3>📋 Console Output</h3>
+            <div id="console-output" class="console-output"></div>
+            <button onclick="clearConsole()" class="btn btn-secondary">Clear Console</button>
+        </div>
+    </div>
+
+    <footer class="netflix-footer">
+        <div class="footer-content">
+            <p>© 2025 Data Structures API | CSC506 Module 5 Project</p>
+            <p>Built with FastAPI • Python • REST API • MVC Architecture</p>
+        </div>
+    </footer>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
+
